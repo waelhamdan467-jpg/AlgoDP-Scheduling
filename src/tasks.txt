@@ -1,0 +1,63 @@
+5
+8
+Study Algorithms,3,9
+Watch Lecture,2,6
+Do Homework,4,12
+Exercise,2,5
+Read Book,1,3
+Clean Room,1,2
+Meditate,1.5,4
+Practice Guitar,2,7
+Watch Tutorial,3.5,8
+Write Essay,3.5,10
+Read News,1,2
+Plan Schedule,2,5
+Organize Files,2.5,3
+Call Friend,1,1
+Learn Python,4.5,15
+Cook Dinner,2,6
+Walk Dog,1,3
+Do Laundry,2,4
+Sketch,1,5
+Solve Puzzles,2,6
+Study Math,3,12
+Watch Documentary,2,7
+Practice Piano,2,8
+Review Notes,1,4
+Check Emails,1,1
+Research Topic,3,10
+Write Blog,2,7
+Learn Spanish,4,14
+Clean Kitchen,1,3
+Exercise,1,5
+Plan Trip,2,6
+Read Article,1,2
+Play Chess,2,5
+Do Assignment,3,9
+Organize Closet,1,2
+Practice Coding,3,13
+Watch Lecture,2,6
+Study Algorithms,3,9
+Solve Problems,2,8
+Read Book,1,3
+Do Homework,4,12
+Exercise,2,5
+Journal Writing,1,4
+Review Flashcards,1,3
+Plan Project,3,10
+Write Summary,2,6
+Listen Podcast,1,2
+Practice Drawing,2,7
+Learn Java,4,15
+Clean Garage,2,5
+Read Novel,2,6
+Organize Desk,1,2
+Cook Lunch,1,3
+Practice Yoga,2,5
+Do Experiment,3,11
+Watch Seminar,2,7
+Write Report,3,12
+Solve Quiz,1,4
+Meditation,1,4
+Study Physics,3,12
+Practice Speaking,2,8
